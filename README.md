@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="ErnestW2019 — AI Infra · LLM Inference · Ascend NPU" />
+</div>
+
 # ErnestW2019
 
 AI Infra engineer in Chengdu, working on LLM and diffusion inference optimization on Ascend NPU and GPUs.
