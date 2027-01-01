@@ -98,16 +98,6 @@ AI Infra engineer based in **Chengdu, China**, focused on making large-model inf
   <img src="https://streak-stats.demolab.com?user=ErnestW2019&theme=tokyonight&hide_border=true&background=0B1222&stroke=1F2C4A&ring=58A6FF&fire=F0883E&currStreakNum=E8F1FF&sideNums=E8F1FF&currStreakLabel=58A6FF&sideLabels=9FB3D9&dates=5F7194" width="70%" alt="ErnestW2019 GitHub Streak" />
 </div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErnestW2019/ErnestW2019/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErnestW2019/ErnestW2019/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ErnestW2019/ErnestW2019/output/github-snake.svg" />
-  </picture>
-</div>
-
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="Measure first · Optimize what matters · Ship in the open" />
 </div>
