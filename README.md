@@ -1,26 +1,27 @@
 # ErnestW2019
 
-AI Infra engineer based in Chengdu. I work on LLM inference optimization on Ascend NPU and GPUs — vLLM / vllm-ascend / vllm-omni, Cache-DiT, and speculative decoding.
+AI Infra engineer in Chengdu, working on LLM and diffusion inference optimization on Ascend NPU and GPUs.
 
-**Focus**
+**Selected merged contributions**
 
-- LLM inference & serving: vLLM, vllm-ascend, vllm-omni
-- Diffusion cache & quantization: Cache-DiT
-- Ascend NPU stack: CANN, Ascend C, HCCL, MindIE
-- Side ecosystem: [EeroEternal](https://github.com/EeroEternal) — XEngine, Evolith, Realizer, EvoKernels, xlb
+- **[vipshop/cache-dit](https://github.com/vipshop/cache-dit)** — replay FP4 fused passes in eval mode ([#1647](https://github.com/vipshop/cache-dit/pull/1647)), test coverage for rowwise SVDQ-FP8 smooth-factor sharding ([#1646](https://github.com/vipshop/cache-dit/pull/1646)), preserve V1 residuals for in-place blocks ([#1609](https://github.com/vipshop/cache-dit/pull/1609))
+- **[lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed)** — accept fused-QKV views in Ascend MHA prefill ([#2649](https://github.com/lightseekorg/tokenspeed/pull/2649))
+- **[caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide)** — added Chapter 6: Context Parallelism & Sequence Parallelism ([#80](https://github.com/caomaolufei/AIInfraGuide/pull/80)), plus docs fixes
+- **[lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)** — resource submissions for the RSI research map
+- **[bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book)** — errata and figure fixes for 《深入理解 AI Infra》
 
-**Projects**
+**In review upstream**
 
-| Project | Description |
-| :--- | :--- |
-| [AscendAIInfra](https://github.com/ErnestW2019/AscendAIInfra) | 昇腾 AI 全栈学习指南 — hardware, CANN / Ascend C, HCCL, and inference. [Live site](https://ernestw2019.github.io/AscendAIInfra/) |
-| [deepseek-v4-flash-offload](https://github.com/ErnestW2019/deepseek-v4-flash-offload) | Serve DeepSeek-V4-Flash on a single Ascend 950PR card via expert offloading (vLLM plugin). |
-| [dsh-unwrapped](https://github.com/ErnestW2019/dsh-unwrapped) | Generate a yearly report for your DeepSeek Harness conversations. Runs locally, no upload. |
-| [PMP_ModSort](https://github.com/ErnestW2019/PMP_ModSort) | Modulation-sorting phase unwrapping for 3D shape measurement. |
+- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** — MoE router input weighting across token dispatchers ([#27888](https://github.com/vllm-project/vllm-ascend/pull/27888)), FP32 linear-bias accumulation for batch invariance ([#27645](https://github.com/vllm-project/vllm-ascend/pull/27645))
+- **[vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)** — omni-modality serving fixes
 
-**Upstream**
+**Projects I maintain**
 
-Contributor to vllm-project/vllm-ascend, vllm-project/vllm-omni, vipshop/cache-dit, lightseekorg/tokenspeed, caomaolufei/AIInfraGuide, and lobehub/awesome-rsi.
+- **[AscendAIInfra](https://github.com/ErnestW2019/AscendAIInfra)** — 昇腾 AI 全栈学习指南：CANN / Ascend C / HCCL / inference ([live site](https://ernestw2019.github.io/AscendAIInfra/))
+- **[deepseek-v4-flash-offload](https://github.com/ErnestW2019/deepseek-v4-flash-offload)** — single-card DeepSeek-V4-Flash serving on Ascend 950PR via expert offloading (vLLM plugin)
+- **[dsh-unwrapped](https://github.com/ErnestW2019/dsh-unwrapped)** — local yearly report for DeepSeek Harness conversations
+- **[PMP_ModSort](https://github.com/ErnestW2019/PMP_ModSort)** — modulation-sorting phase unwrapping for 3D shape measurement
+- **[EeroEternal](https://github.com/EeroEternal)** — second account: XEngine, Evolith, Realizer, EvoKernels, xlb
 
 **Stack**
 
