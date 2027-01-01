@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="ErnestW2019 — AI Infra · LLM Inference · Ascend NPU" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1500&color=8AB4F8&center=true&vCenter=true&width=720&height=40&lines=AI+Infra+Engineer+%C2%B7+Chengdu;LLM+Inference+on+Ascend+NPU+%26+GPUs;vLLM+%C2%B7+Cache-DiT+%C2%B7+Ascend+NPU" alt="AI Infra Engineer · Chengdu · LLM Inference on Ascend NPU & GPUs" />
 </div>
 
 # ErnestW2019
 
-AI Infra engineer in Chengdu, working on LLM and diffusion inference optimization on Ascend NPU and GPUs.
+I work on LLM and diffusion inference optimization on Ascend NPU and GPUs.
 
 **Focus**
 
@@ -17,14 +17,6 @@ AI Infra engineer in Chengdu, working on LLM and diffusion inference optimizatio
 - [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend), [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni)
 - [vipshop/cache-dit](https://github.com/vipshop/cache-dit), [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed)
 - [caomaolufei/AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide), [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)
-
-**Projects**
-
-- **[AscendAIInfra](https://github.com/ErnestW2019/AscendAIInfra)** — 昇腾 AI 全栈学习指南 ([live site](https://ernestw2019.github.io/AscendAIInfra/))
-- **[deepseek-v4-flash-offload](https://github.com/ErnestW2019/deepseek-v4-flash-offload)** — single-card DeepSeek-V4-Flash serving on Ascend 950PR via expert offloading
-- **[dsh-unwrapped](https://github.com/ErnestW2019/dsh-unwrapped)** — local yearly report for DeepSeek Harness conversations
-- **[PMP_ModSort](https://github.com/ErnestW2019/PMP_ModSort)** — modulation-sorting phase unwrapping for 3D shape measurement
-- **[EeroEternal](https://github.com/EeroEternal)** — second account: XEngine, Evolith, Realizer, EvoKernels, xlb
 
 **Stack**
 
