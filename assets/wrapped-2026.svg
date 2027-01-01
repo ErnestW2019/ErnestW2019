@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="2026 Wrapped">
+  
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#0c1630"/>
+      <stop offset="1" stop-color="#0b1226"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8f1ff"/>
+      <stop offset="0.55" stop-color="#8fd0ff"/>
+      <stop offset="1" stop-color="#b79bff"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2e82c8" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#2e82c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7a46c8" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#7a46c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#28965a" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#28965a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.028" stroke-width="1"/>
+    </pattern>
+    <style>
+      @keyframes twinkle { 0%,100% { opacity: 0.15; } 50% { opacity: 0.85; } }
+      .tw { animation: twinkle 3.4s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      .cursor { animation: blink 1.05s step-end infinite; }
+      @keyframes floaty { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      .floaty { animation: floaty 5s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1280" height="300" rx="22" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="300" rx="22" fill="url(#grid)"/>
+  <circle cx="120" cy="30" r="200" fill="url(#glowCyan)" opacity="0.7"/>
+  <circle cx="1160" cy="290" r="220" fill="url(#glowViolet)" opacity="0.7"/>
+  <text x="48" y="58" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="24" font-weight="700" fill="url(#titleGrad)">2026 WRAPPED</text>
+  <text x="48" y="84" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#7f93b8">Open source year in review · ErnestW2019 × EeroEternal</text>
+  <rect x="1006" y="36" width="226" height="34" rx="17" fill="#101a30" stroke="#2a3a5e" stroke-width="1"/>
+  <text x="1119" y="58" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" fill="#58a6ff">2026.01.01 — 2026.12.31</text>
+  <g>
+      <rect x="48" y="110" width="224" height="164" rx="18" fill="#101a30" stroke="#223252" stroke-width="1.2"/>
+      <rect x="74" y="110" width="56" height="4" rx="2" fill="#3fb950"/>
+      <text x="74" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" fill="#3fb950">11,401</text>
+      <text x="74" y="224" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#e8f1ff">Contributions</text>
+      <text x="74" y="250" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#7f93b8">two accounts · peak 268</text>
+    </g>
+    <g>
+      <rect x="288" y="110" width="224" height="164" rx="18" fill="#101a30" stroke="#223252" stroke-width="1.2"/>
+      <rect x="314" y="110" width="56" height="4" rx="2" fill="#58a6ff"/>
+      <text x="314" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" fill="#58a6ff">4,454</text>
+      <text x="314" y="224" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#e8f1ff">Commits</text>
+      <text x="314" y="250" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#7f93b8">public commits · 2026</text>
+    </g>
+    <g>
+      <rect x="528" y="110" width="224" height="164" rx="18" fill="#101a30" stroke="#223252" stroke-width="1.2"/>
+      <rect x="554" y="110" width="56" height="4" rx="2" fill="#a371f7"/>
+      <text x="554" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" fill="#a371f7">1,284</text>
+      <text x="554" y="224" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#e8f1ff">Pull Requests</text>
+      <text x="554" y="250" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#7f93b8">1,205 merged · 93.8%</text>
+    </g>
+    <g>
+      <rect x="768" y="110" width="224" height="164" rx="18" fill="#101a30" stroke="#223252" stroke-width="1.2"/>
+      <rect x="794" y="110" width="56" height="4" rx="2" fill="#f0883e"/>
+      <text x="794" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" fill="#f0883e">116</text>
+      <text x="794" y="224" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#e8f1ff">Issues</text>
+      <text x="794" y="250" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#7f93b8">opened across repos</text>
+    </g>
+    <g>
+      <rect x="1008" y="110" width="224" height="164" rx="18" fill="#101a30" stroke="#223252" stroke-width="1.2"/>
+      <rect x="1034" y="110" width="56" height="4" rx="2" fill="#f778ba"/>
+      <text x="1034" y="190" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" fill="#f778ba">278</text>
+      <text x="1034" y="224" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#e8f1ff">Active Days</text>
+      <text x="1034" y="250" font-family="'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" fill="#7f93b8">108-day longest streak</text>
+    </g>
+  <rect x="1" y="1" width="1278" height="298" rx="21" fill="none" stroke="#1f2c4a" stroke-width="1.5"/>
+</svg>
